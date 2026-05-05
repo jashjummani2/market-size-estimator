@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Logs & pids
+logs/
+
+# macOS
+.DS_Store
+
+# Node (legacy stub files)
+node_modules/
+
+# IDE
+.vscode/settings.json
